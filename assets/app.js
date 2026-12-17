@@ -827,7 +827,7 @@ var certificateData = {
     image: 'assets/certificates/WhatsApp Image 2026-11-29 at 6.16.31 PM.jpeg', // Set image path here, e.g. 'assets/images/certificates/route.png'
     description: 'Comprehensive software engineering diploma covering end-to-end mobile application architecture with Flutter and Android. Curriculum encompasses complex UI implementation, RESTful API consumption with Dio and HTTP.',
     skills: ['Flutter', 'Dart', 'Android', 'Kotlin',],
-    status: ''
+    status: 'Completed Track'
   },
   cypersecurity: {
     title: 'HCIA-Security V4.0 Course',
