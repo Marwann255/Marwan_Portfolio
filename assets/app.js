@@ -566,6 +566,22 @@ var projectData = {
       'Azkar browse and read Azkar'
     ],
     images:['assets/images/islami/Screenshot_20260928_213942.png','assets/images/islami/Screenshot_20261001_174214.png','assets/images/islami/Screenshot_20261001_174219.png','assets/images/islami/Screenshot_20261001_174224.png','assets/images/islami/Screenshot_20261001_174228.png','assets/images/islami/Screenshot_20260928_213925.png','assets/images/islami/Screenshot_20260928_213933.png','assets/images/islami/Screenshot_20261001_173149.png','assets/images/islami/Screenshot_20261001_174137.png','assets/images/islami/Screenshot_20261001_173626.png']
+  },
+    pharoh: {
+    title: 'Pharoh Lens — Ancient Artifact Scanner',
+    category: 'Computer Vision & Mobile AI',
+    timeline: '2026',
+    description: 'A Flutter app that identifies ancient Egyptian artifacts from a gallery photo or a live camera frame. An on-device TensorFlow Lite model turns each image into an embedding and matches it against a reference gallery, so recognition runs on the phone. Built with a DEPI team using Cubit and a repository layer.',
+    stack: ['Flutter', 'Dart', 'TensorFlow Lite', 'Google ML Kit', 'Bloc / Cubit', 'Repository Pattern', 'image_picker', 'Camera'],
+    github: 'https://github.com/Marwann255/Pharoh-Lens',
+    features: [
+      'Scan an artifact from the gallery (image_picker) or from live camera frames.',
+      'On-device recognition with a TFLite model: 224×224 input, 1280-dimension embeddings.',
+      'Nearest-match search against a gallery of 89 reference embeddings.',
+      'Camera frames are converted to ML Kit InputImage and preprocessed before inference.',
+      'Scanner state managed with ScannerCubit and a ScannerRepository that hides the image source and recognizer from the UI.'
+    ],
+    images:['assets/images/pharoh_lens/Screenshot_20261205_145726.png','assets/images/pharoh_lens/Screenshot_20261205_145733.png','assets/images/pharoh_lens/Screenshot_20261205_145803.png','assets/images/pharoh_lens/Screenshot_20261205_145809.png','assets/images/pharoh_lens/Screenshot_20261205_145832.png','assets/images/pharoh_lens/Screenshot_20261205_145839.png','assets/images/pharoh_lens/Screenshot_20261205_145847.png','assets/images/pharoh_lens/Screenshot_20261205_145855.png','assets/images/pharoh_lens/Screenshot_20261205_145905.png','assets/images/pharoh_lens/Screenshot_20261205_145919.png','assets/images/pharoh_lens/Screenshot_20261205_145952.png']
   }
 };
 
@@ -804,14 +820,14 @@ var certificateData = {
   route: {
     title: 'Mobile Application Development Diploma',
     issuer: 'Route Academy',
-    category: 'Mobile & Flutter',
+    category: 'Android & Flutter',
     issueDate: 'November 2026',
-    credentialId: 'ROUTE-DIP-2026-MG',
+    credentialId: '',
     verifyUrl: '',
-    image: '', // Set image path here, e.g. 'assets/images/certificates/route.png'
-    description: 'Comprehensive software engineering diploma covering end-to-end mobile application architecture with Flutter and Dart. Curriculum encompasses complex UI implementation, RESTful API consumption with Dio and HTTP, offline-first local persistence with Hive and SharedPreferences, MVVM design pattern, and clean code principles.',
-    skills: ['Flutter', 'Dart', 'REST APIs', 'Dio / Http', 'MVVM Architecture', 'Hive Local DB', 'SharedPreferences', 'State Management'],
-    status: 'Verified Credential'
+    image: 'assets/certificates/WhatsApp Image 2026-11-29 at 6.16.31 PM.jpeg', // Set image path here, e.g. 'assets/images/certificates/route.png'
+    description: 'Comprehensive software engineering diploma covering end-to-end mobile application architecture with Flutter and Android. Curriculum encompasses complex UI implementation, RESTful API consumption with Dio and HTTP.',
+    skills: ['Flutter', 'Dart', 'Android', 'Kotlin',],
+    status: ''
   },
   cypersecurity: {
     title: 'HCIA-Security V4.0 Course',
